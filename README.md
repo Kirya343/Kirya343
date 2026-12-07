@@ -1,53 +1,42 @@
 # Kirill Kodolov
 
-Full-stack web developer focused on Java/Spring and React/Next.js.
+**Full-Stack Software Engineer (Java / Spring Boot + TypeScript / React)**
 
-## Stack
+I design and build end-to-end web systems — from modular backend architectures and real-time messaging to responsive TypeScript frontends and containerized production deployments.
 
-**Backend**  
-Java, Spring Boot, Spring Security, JPA/Hibernate, REST, WebSocket/STOMP, RabbitMQ
+---
 
-**Frontend**  
-TypeScript, JavaScript, React, Next.js, Vite, HTML5, CSS/SCSS, Thymeleaf
+## Tech Stack
 
-**Databases**  
-PostgreSQL, MariaDB/MySQL, Redis
+- **Backend:** Java 21, Spring Boot, Spring Security (OAuth2 / JWT), Spring Data JPA, WebSocket / STOMP, RabbitMQ
+- **Frontend:** TypeScript, React, Next.js, Vite, PWA, Media Source Extensions (MSE)
+- **Data & Storage:** PostgreSQL, MariaDB, Redis, S3-compatible Object Storage
+- **DevOps & Cloud:** Docker, Linux, Nginx, Ansible, Microsoft Azure, FFmpeg
 
-**Infrastructure**  
-Docker, Linux, Nginx, Ansible, Microsoft Azure
+---
 
-**Tools**  
-Git, Maven, Gradle, FFmpeg
+## Featured Projects
 
-## Projects
+### [Kai Music](https://github.com/kirya343/Kai-Music) — Real-Time Collaborative Audio Streaming Platform
+*Java 21 · Spring Boot · React · TypeScript · MariaDB · WebSocket/STOMP · FFmpeg · Docker*
 
-### Kai Music
+End-to-end music streaming service with synchronized multi-user listening rooms, designed, built, and deployed independently.
 
-Full-stack real-time music streaming platform built with Java 21, Spring Boot, React, TypeScript and MariaDB. Independently designed, developed and deployed.
+- **Low-Latency Media Streaming:** Built custom audio delivery pipeline using fragmented MP4, browser Media Source Extensions (MSE), and WebSocket/STOMP.
+- **Playback Synchronization:** Implemented server-authoritative state sync across multiple concurrent listeners in shared rooms.
+- **Media Processing Pipeline:** Automated audio ingestion, validation, and transcoding via FFmpeg, including a Telegram bot upload integration.
+- **Modular Architecture:** Structured backend with strict separation of domain and application layers; shipped frontend as an installable Progressive Web App (PWA).
+- **Production Deployment:** Containerized services with Docker behind Nginx reverse proxy on Linux.
 
-- Real-time audio streaming using fragmented MP4, Media Source Extensions (MSE) and WebSocket/STOMP
-- Server-controlled playback synchronization and audio delivery
-- Listening rooms with synchronized playback and multiple listeners
-- Personal and shared playlists with queue management
-- Audio upload, processing and transcoding using FFmpeg
-- Telegram bot integration for uploading audio files
-- Modular backend architecture with separated domain and application layers
-- REST APIs and WebSocket-based communication
-- JPA / Hibernate for database access
-- Docker-based deployment with Nginx and Linux infrastructure
-- Progressive Web App (PWA) support
+---
 
-### Workswap
+### [Workswap](https://github.com/kirya343/WorkSwap) — Multi-Service Marketplace Platform
+*Java · Spring Boot · Next.js · React · TypeScript · PostgreSQL · Redis · RabbitMQ · S3*
 
-Full-stack marketplace platform built with Java, Spring Boot, React, Next.js and PostgreSQL.
+Full-stack marketplace platform built with decoupled services, asynchronous event processing, and multiple frontend clients.
 
-- Multi-frontend architecture with separate applications for different parts of the platform
-- Spring Boot REST APIs
-- Separate authentication service
-- JWT / OAuth2 authentication and authorization
-- WebSocket / STOMP for real-time communication
-- RabbitMQ for asynchronous messaging
-- JPA / Hibernate with optimized database access and DTO projections
-- PostgreSQL and Redis
-- S3-compatible object storage for user-uploaded images
-- Docker-based deployment
+- **Distributed & Multi-Frontend Architecture:** Separated core domain APIs, dedicated authentication service, and distinct frontend applications for different user workflows.
+- **Security & Auth:** Implemented centralized authentication and role-based access control using OAuth2 and JWT.
+- **Event-Driven & Real-Time Features:** Built real-time user communication over WebSocket/STOMP and decoupled background workflows with RabbitMQ.
+- **Data Performance & Storage:** Optimized PostgreSQL queries using DTO projections and Redis caching; integrated S3-compatible storage for media assets.
+- **Infrastructure:** Packaged and deployed multi-container environment using Docker.
